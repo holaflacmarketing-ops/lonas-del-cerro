@@ -60,6 +60,8 @@ figure{margin:0;display:flex;flex-direction:column}
 .cap img{width:100%;max-width:470px}
 figcaption{margin-top:10px;font-size:15px}
 .gar{background:var(--rojo);color:#fff;padding:clamp(40px,5vw,72px) var(--g);display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center}
+.env{background:#fff;padding:clamp(40px,5vw,72px) var(--g);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) auto;gap:20px 48px;align-items:center}
+.env p{font-size:19px}
 .seis{font-size:clamp(60px,10vw,140px);font-weight:900;line-height:.95;letter-spacing:-.04em}
 .gar div p{margin-top:8px;font-size:19px}
 .fin{position:relative;background:var(--rojo);color:#fff;padding:clamp(60px,7vw,100px) var(--g);display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
@@ -78,11 +80,12 @@ nav{display:none}header .btn{margin-left:auto}
 .hero,.cat{grid-template-columns:minmax(0,1fr)}
 .txt{padding:34px var(--g) 36px}
 .foto{min-height:0;aspect-ratio:4/3}
-.pasos ol,.tes{grid-template-columns:minmax(0,1fr)}
+.pasos ol,.tes,.env{grid-template-columns:minmax(0,1fr)}
+.env .btn{justify-self:start}
 }
 @media(max-width:600px){
 .logo img{width:56px}html{scroll-padding-top:78px}
-.txt .btn,.head .btn,.fin .btn{width:100%}
+.txt .btn,.head .btn,.fin .btn,.env .btn{width:100%}
 .car{margin-right:calc(-1*var(--g))}
 .ph{height:auto;width:76vw;max-width:none;aspect-ratio:4/5}
 .cap{padding:14px}
